@@ -17,3 +17,7 @@ To get started into making your first UCDC Datapack, click the link below.
 
 ### Auto-Use:
 A QoL addition that allows held stacks to be automatically consumed with proper calculation of level increase, toggleable;
+
+## Getting Started
+To get started into making your first UCDC Datapack, click the link below.
+### [LINK HERE](test)

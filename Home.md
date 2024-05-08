@@ -20,4 +20,4 @@ A QoL addition that allows held stacks to be automatically consumed with proper 
 
 ## Getting Started
 To get started into making your first UCDC Datapack, click the link below.
-### [LINK HERE](test)
+# [USER'S MANUAL](https://github.com/Wondiws98/ultimate-composter-data-configurator/wiki/USER'S-MANUAL)

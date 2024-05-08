@@ -3,5 +3,5 @@ The first step into make a UDCD Datapack should making the base for the Datapack
 ### Defining the List of Compostables
 ### Defining the Default output and Composting Time
 ### Defining a Modifier
-### Using AutoUse
+### Using Auto-Use
 
